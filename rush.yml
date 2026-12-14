@@ -4,7 +4,7 @@ version: '1.0.0'
 
 # The minimum Android SDK level your extension supports. Minimum SDK defined in
 # AndroidManifest.xml is ignored, you should always define it here.
-min_sdk: 21
+min_sdk: 23
 
 
 # External libraries your extension depends on. These can be local JARs / AARs
