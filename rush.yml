@@ -19,8 +19,9 @@ dependencies:
 # Dependencies are resolved from Maven Central and Google's Maven repository. If
 # the library you want to use is not available in these repositories, you can
 # add additional repositories by specifying their URLs here.
-#repositories:
+repositories:
 #- https://jitpack.io
+- https://dl.google.com/dl/android/maven2
 
 # Assets that your extension needs. Every asset file must be stored in the assets
 # directory as well as declared here. Assets can be of any type.
