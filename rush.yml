@@ -14,7 +14,7 @@ min_sdk: 23
 dependencies:
 #- example.jar                 # Local JAR or AAR file stored in "deps" directory
 #- com.example:foo-bar:1.2.3   # Coordinate of some remote Maven artifact
-- com.google.mlkit:digital-ink-recognition:19.0.0
+- com.google.mlkit:digital-ink-recognition:18.1.0
 
 # Dependencies are resolved from Maven Central and Google's Maven repository. If
 # the library you want to use is not available in these repositories, you can
